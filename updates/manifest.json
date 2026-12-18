@@ -1,5 +1,5 @@
 {
-  "version": "1.0.30",
-  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.30.zip",
-  "notes": "ตรวจเจอหน้า CAPTCHA แบบ \"Press and hold\" แล้วขึ้นสถานะ CAPTCHA • จอที่ติด CAPTCHA ถูกข้าม เปิดจอถัดไปแทน • รวมทุกอย่างจาก 1.0.29"
+  "version": "1.0.31",
+  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.31.zip",
+  "notes": "จอที่ขึ้น Loading (โหลด world/เปลี่ยนแมพ/วาร์ป) นานเกิน 60 วินาที ปิดแล้วเปิดใหม่อัตโนมัติ • ตรวจเจอ CAPTCHA \"Press and hold\" ที่ขึ้นในหน้าต่าง Roblox แล้วขึ้นสถานะ CAPTCHA + ข้ามจอ • รวมทุกอย่างจาก 1.0.30"
 }
