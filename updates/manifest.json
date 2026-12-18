@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.0.zip",
-  "notes": "เวอร์ชันแรกที่มีระบบ License Key และระบบอัพเดตอัตโนมัติ"
+  "version": "1.0.2",
+  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.2.zip",
+  "notes": "เวอร์ชันทดสอบ: เพิ่มปุ่มเช็คอัพเดตในหน้าตั้งค่าแอพ, แก้ระบบอัพเดตให้อ่านข้อมูลเวอร์ชันได้ถูกต้อง, ไม่เขียนทับไฟล์ข้อมูลตอนอัพเดต"
 }
