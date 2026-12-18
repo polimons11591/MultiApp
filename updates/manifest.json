@@ -1,5 +1,5 @@
 {
-  "version": "1.0.24",
-  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.24.zip",
-  "notes": "หน้าตาใหม่ทั้งแอพ (ดำ-เขียวมะนาว) • ดูแบบตาราง/Grid • หลอด Knock ต่อจอและหลอดรวม 3 สี • การ์ด CPU/RAM/GPU/Ping/Roblox • ย่อหน้าจอให้พอดีจอ FHD • Game tools • สถานะ Loading แยกจากจอมีปัญหา • กันคิวเปลี่ยนกลุ่มเร็วตอนโหลด world • ล้างล็อกอิน Roblox ค้างก่อนเปิดจอ (แก้ 403 ต่อกัน) • หน้าเพิ่มไอดีใหม่ + คัดลอก ID:PASS • หน้าใส่ License Key ใหม่"
+  "version": "1.0.25",
+  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.25.zip",
+  "notes": "แก้หน้าเพิ่มไอดี: ไอดีที่นำเข้ามาแต่ยังไม่เคยล็อกอินในเครื่องนี้จะไม่ขึ้น \"✓ เคยเข้า\" แล้ว (ต้องมีโปรไฟล์เบราว์เซอร์จริง) และจะเข้าคิวล็อกอินเมื่อกดบันทึก • รวมทุกอย่างจาก 1.0.24"
 }
