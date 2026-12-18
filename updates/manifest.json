@@ -1,5 +1,5 @@
 {
-  "version": "1.0.29",
-  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.29.zip",
-  "notes": "ข้ามจอที่ไอดีถูกล็อก/แบน แล้วเปิดจอถัดไปแทน • Knock รีเซ็ตเป็น 0 ทุกวัน 07:00 (เวลาไทย) • ช่อง Knock ทั้งหมด • จอค้างโหลด (Stuck loading) เกิน 60 วินาที ปิดแล้วเปิดใหม่อัตโนมัติ • รวมทุกอย่างจาก 1.0.25"
+  "version": "1.0.30",
+  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.30.zip",
+  "notes": "ตรวจเจอหน้า CAPTCHA แบบ \"Press and hold\" แล้วขึ้นสถานะ CAPTCHA • จอที่ติด CAPTCHA ถูกข้าม เปิดจอถัดไปแทน • รวมทุกอย่างจาก 1.0.29"
 }
