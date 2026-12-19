@@ -1,5 +1,6 @@
 {
-  "version": "1.0.31",
-  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.31.zip",
-  "notes": "จอที่ขึ้น Loading (โหลด world/เปลี่ยนแมพ/วาร์ป) นานเกิน 60 วินาที ปิดแล้วเปิดใหม่อัตโนมัติ • ตรวจเจอ CAPTCHA \"Press and hold\" ที่ขึ้นในหน้าต่าง Roblox แล้วขึ้นสถานะ CAPTCHA + ข้ามจอ • รวมทุกอย่างจาก 1.0.30"
+  "version": "1.0.32",
+  "url": "https://raw.githubusercontent.com/polimons11591/multiapp/main/updates/update-1.0.32.zip",
+  "size": 901324,
+  "notes": "หน้าแจ้งอัพเดตใหม่ มีหลอดดาวน์โหลด • แถบเครื่องมือใหม่ + ชิปกรองสถานะ • ปุ่ม Claim reward แบบหิมะ บอกพร้อมรับ/กำลังรับ/รับครบ • ปุ่มเปิดจอ ไล่เปิดทั้งกลุ่ม • หน้า Trade ใหม่: เลือกผู้ส่ง, สถานะต่อไอดี, ตั้งค่าของที่ตัวส่งจะส่ง • Resume queue = สวิตช์หลัก ไม่กด Resume ไม่มีอะไรทำงานเอง (เทรดได้เสมอ) • เติมจอเปิดไว้เสมอ • สคริปต์ UBG r58: รับ Winter ได้ ข้าม Festive Re-Roll, ยืนเทรดไม่โดนปิดเกม, รวมทบเงินไม่ค้าง"
 }
